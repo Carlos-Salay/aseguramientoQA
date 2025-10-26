@@ -1,0 +1,34 @@
+{
+  "Agregar un producto" : {
+    "transaction" : "Agregar un producto",
+    "sampleCount" : 50000,
+    "errorCount" : 8535,
+    "errorPct" : 17.07,
+    "meanResTime" : 5832.316920000052,
+    "medianResTime" : 5642.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 25112.0,
+    "pct1ResTime" : 5955.0,
+    "pct2ResTime" : 6279.950000000001,
+    "pct3ResTime" : 6569.0,
+    "throughput" : 1021.5339353573326,
+    "receivedKBytesPerSec" : 877.636475337617,
+    "sentKBytesPerSec" : 633.7139637942835
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 50000,
+    "errorCount" : 8535,
+    "errorPct" : 17.07,
+    "meanResTime" : 5832.316920000052,
+    "medianResTime" : 5642.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 25112.0,
+    "pct1ResTime" : 5955.0,
+    "pct2ResTime" : 6279.950000000001,
+    "pct3ResTime" : 6569.0,
+    "throughput" : 1021.5339353573326,
+    "receivedKBytesPerSec" : 877.636475337617,
+    "sentKBytesPerSec" : 633.7139637942835
+  }
+}

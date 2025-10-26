@@ -1,0 +1,20 @@
+Hola damita bella, espero estes bien:)
+
+imagino que te dormiste mientras haciamos lo del microservicio jsjs (normal hasta yo me dormiria si hablara tanto jsjsjsjs)
+
+pero te deje en este archivo todo lo que necesitas para armar la fase 2 de tu proyecto de QA
+
+
+la carpeta de electronica-report contiene las metricas que vimos, esa la debes poner como evidencia
+el archivo que esta en esa carpeta que se llama statistics pasasela a chatgpt y dile que te arme una tabla resumen de los resultados de tus pruebas
+
+igual te pase un documento de word que es mio, donde te deje como deberia de verse con todo lo que hicimos, ahi dejas la evidencia
+
+ahora bien en tu proyecto hace falta hacer test unitarios, porque no tienen ninguno, y eso es parte del documento como veras
+
+
+
+
+PD: lo de arriba ya no cuenta porque no te habias dormido jsjs >.<
+
+Te quiero el viernes hacemos los test:)
